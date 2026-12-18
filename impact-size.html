@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-l2INkJEPqpUTsdeq2QJO54jHjxRrMrGtut0XLOs53l4='; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>何人分として報告されたか | QIAO YIREN</title>
+<meta name="description" content="日本の個人情報保護委員会の公表集計で、個人情報の漏えい等の報告に記載された人数の規模を比べる。">
+<style>
+:root{--linen:#f2ede2;--ink:#161e27;--dark:#20352f;--leaf:#364f42;--faint:#a7aaa0;--sage:#cfe0cb;--plain:#fff9ed;--gold:#ffce8a;--rust:#f1a995;--green:#c8e098;--serif:"Noto Serif CJK JP","Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",YuMincho,serif;--sans:"Noto Sans CJK JP","Hiragino Sans","Yu Gothic",Meiryo,system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;background:var(--linen);color:var(--ink);font-family:var(--sans);line-height:1.7}[hidden]{display:none!important}a{color:inherit;text-underline-offset:.22em}:focus-visible{outline:2px solid #246b9f;outline-offset:3px}
+.jump:not(:focus){position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}.jump:focus{position:fixed;top:1rem;left:1rem;background:var(--plain);padding:.5rem;z-index:2}
+.hero,.top,.scope,.meta{max-width:70rem;margin-inline:auto;padding-inline:clamp(1rem,6vw,5rem)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:.4rem 1rem;flex-wrap:wrap;padding-block:1.1rem;border-bottom:1px solid #778175;font-size:.73rem;letter-spacing:.085em;font-weight:700}
+.top span:last-child{text-align:end;white-space:nowrap}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(8rem,.53fr);align-items:center;gap:1rem;padding-block:clamp(2.35rem,8vw,6rem) clamp(1.8rem,5vw,3.7rem)}
+.hero small,.eyebrow{font-size:.71rem;font-weight:750;letter-spacing:.11em}
+.hero h1{font:700 clamp(2.1rem,7vw,5.35rem)/1.16 var(--serif);letter-spacing:-.045em;margin:.5rem 0 .95rem;text-wrap:balance}
+.hero p{font-size:clamp(.9rem,2.3vw,1.1rem);margin:0;max-width:40em}.hero-action{display:inline-flex;gap:.45rem;align-items:center;min-height:44px;margin-top:.75rem;font-weight:750}
+.hero-aside{margin:0;border-inline-start:1px solid #778175;padding-inline-start:1rem;align-self:center}.hero-aside svg{display:block;width:100%;height:auto;max-height:260px}.hero-aside figcaption{font-size:.72rem;margin:.4rem 0 0;color:#445649}
+.instro{background:var(--dark);color:var(--plain);max-width:70rem;margin-inline:auto;padding:clamp(1rem,6vw,4.2rem) clamp(1rem,6vw,5rem)}.instro :focus-visible{outline-color:var(--gold)}
+.instro h2{font:700 clamp(1.55rem,4.1vw,2.55rem)/1.35 var(--serif);margin:.25rem 0 0;letter-spacing:-.045em}.instro .eyebrow,.instrument-explain{color:var(--sage)}
+.instrument-explain{font-size:.85rem;margin:.4rem 0 1.3rem;max-width:55em}.instrument-pad{background:var(--leaf);border-block:1px solid #90a798;padding:clamp(.75rem,2.9vw,1.5rem);margin-block-end:1.5rem}
+.instrument-pad label{font-size:.9rem;font-weight:700}.instrument-pad output{display:block;font:750 clamp(1.45rem,4vw,2.4rem)/1.27 var(--serif);margin:.38rem 0;color:var(--gold)}
+.instrument-pad input{width:100%;min-height:2.75rem;margin:.1rem 0 0;accent-color:var(--gold);cursor:ew-resize}.instrument-ticks{display:flex;justify-content:space-between;gap:.3rem;font-size:.69rem;font-variant-numeric:tabular-nums;line-height:1.2}.instrument-pad p{font-size:.76rem;margin:.58rem 0 0}
+.static-message{border-block:1px solid #91a69b;padding:.6rem 0;margin:0 0 1.3rem;font-weight:700}.rail-scale{display:flex;justify-content:space-between;margin:0 .35rem;color:var(--sage);font-size:.75rem;font-variant-numeric:tabular-nums}
+.rails{list-style:none;margin:0;padding:0}.rail-row{padding:.9rem 0 1rem;border-bottom:1px solid #8a9e90}.rail-row dl,.rail-row dt,.rail-row dd{margin:0}
+.rail-row dl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.7rem;align-items:baseline}.rail-row dt{font-weight:700;font-size:.89rem;line-height:1.35}.rail-row dd{text-align:end;white-space:nowrap;font-variant-numeric:tabular-nums}
+.rail-row .rail-rate{font:700 clamp(1.32rem,4.5vw,2.15rem)/1.1 var(--serif);letter-spacing:-.02em}.rail-count{display:block;font-size:.76rem;color:var(--sage);margin-top:.1rem}
+.rail-track{height:1.35rem;position:relative;margin:.55rem .35rem 0;isolation:isolate;--shape:var(--gold);background:linear-gradient(to right,transparent calc(33.333% - .5px),#99ae9e 33.333%,transparent calc(33.333% + .5px)),linear-gradient(to right,transparent calc(66.666% - .5px),#99ae9e 66.666%,transparent calc(66.666% + .5px)),linear-gradient(to bottom,transparent calc(50% - .5px),#c0cbbe 50%,transparent calc(50% + .5px));border-inline:1px solid #99ae9e}
+.rail-track i{position:absolute;inset-inline-start:var(--position);top:50%;width:.95rem;height:.95rem;transform:translate(-50%,-50%);background:var(--shape);border:1px solid var(--dark);border-radius:50%;box-shadow:0 0 0 1px var(--shape)}
+.rail-row:nth-child(2) .rail-track{--shape:var(--rust)}.rail-row:nth-child(2) .rail-track i{border-radius:0;transform:translate(-50%,-50%) rotate(45deg);width:.81rem;height:.81rem}
+.rail-row:nth-child(3) .rail-track{--shape:var(--green)}.rail-row:nth-child(3) .rail-track i{border-radius:0}
+@media(prefers-reduced-motion:no-preference){.rail-track i{transition:inset-inline-start .24s cubic-bezier(.19,.8,.33,1)}}
+.instro-foot{font-size:.8rem;color:var(--sage);margin:.9rem 0 0;line-height:1.65}.scope{padding-block:clamp(2rem,6.8vw,4rem)}.scope h2{font:700 clamp(1.55rem,4vw,2.5rem)/1.35 var(--serif);margin:.2rem 0 .62rem}.scope p{max-width:55em;font-size:.87rem;margin:0 0 1rem}
+.scope details{border-block:1px solid #778175;padding-block:.55rem}.scope summary,.meta summary{cursor:pointer;min-height:2.75rem;padding-block:.6rem;font-size:.84rem;font-weight:750;text-decoration:underline;text-underline-offset:.18em}
+.scope table{width:100%;max-width:53rem;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:clamp(.69rem,2.2vw,.88rem);text-align:right}.scope table caption{font-size:.74rem;text-align:left;margin:0 0 .35rem}
+.scope th,.scope td{border-bottom:1px solid #abb0a4;padding:.46rem .23rem;vertical-align:bottom}.scope :is(th,td):first-child{text-align:left}.scope thead th{white-space:normal;word-break:normal;overflow-wrap:anywhere;line-height:1.25}.scope .unknown{background:#e2e4d9}
+.meta{border-top:1px solid #778175;padding-block:1rem 1.8rem;font-size:.78rem;color:#37453b}
+@media(max-width:540px){.hero{display:block}.hero-aside{display:none}.rail-row dl{gap:.5rem}.rail-count{font-size:.73rem}.rail-track i{width:.8rem;height:.8rem}.rail-row:nth-child(2) .rail-track i{width:.7rem;height:.7rem}}
+@media print{.top{padding-block:.4rem}.hero{padding-block:1rem}.instro{background:white;color:black;padding-block:1rem}.instro h2,.eyebrow,.instro-foot,.rail-scale,.rail-count,.instrument-explain{color:black}.instrument-pad{display:none}.rail-track{print-color-adjust:exact}.scope{padding-block:1rem}}
+@media(forced-colors:active){.rail-track i{border:2px solid CanvasText;background:Highlight;forced-color-adjust:none}}
+
+.readout{font-weight:740;border-inline-start:3px solid var(--gold);margin:.95rem 0 .6rem;padding:.26rem 0 .26rem .75rem;font-size:.84rem}
+
+.lens-guide{border:0;padding:0;position:relative;align-self:end}
+.lens-guide figcaption{margin:0 0 .4rem;font-weight:750;color:var(--ink)}
+.lens-stubs{position:relative;background:var(--plain);border-block:1px solid #778175;isolation:isolate}
+.lens-stubs::after{content:"";position:absolute;inset-block:0;inset-inline-start:1rem;border-inline-start:1px dashed #939e8d;pointer-events:none;z-index:-1}
+.lens-stubs a{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:.08rem .48rem;padding:.6rem .7rem .6rem 1.7rem;min-block-size:3.9rem;text-decoration:none}
+.lens-stubs a+a{border-block-start:1px dashed #778175}
+.lens-stubs a:hover{background:#e6e8d9}.lens-stubs b{font:700 clamp(.93rem,2vw,1.12rem)/1.35 var(--serif);grid-column:1}
+.lens-stubs small{color:#445649}.lens-stubs a>span{grid-column:2;grid-row:1 / span 2;font-size:.72rem;white-space:nowrap;text-decoration:underline;text-underline-offset:.19em}
+.lens-guide .lens-thread{font-size:.72rem!important;margin:.32rem 0 0;color:#445649;padding-inline-start:1.7rem}
+.axis-controls{display:flex;gap:.35rem;margin:0 0 .55rem}.axis-controls button{cursor:pointer;min-block-size:2.75rem;min-inline-size:3.4rem;border:1px solid var(--sage);border-radius:3px;padding:.38rem .68rem;background:none;color:var(--plain);font:700 .83rem var(--sans)}
+.axis-controls button[aria-pressed=true]{background:var(--plain);color:var(--dark);border-color:var(--plain)}
+.scope-basis{color:var(--sage);margin:0 0 .75rem;font-size:.77rem;line-height:1.6}
+.axis-caption{margin:0 0 .2rem;color:var(--plain);font-weight:700;font-size:.77rem}
+.rail-unknown{display:block;margin-block-start:.07rem;font-size:.69rem;white-space:normal;color:var(--sage)}
+.rail-row dd{max-inline-size:min(46vw,14rem)}
+.instro[data-axis-jump] .rail-track i{transition:none!important}
+@media(max-width:540px){.hero .lens-guide{display:block;margin-block-start:1.15rem}.lens-guide .lens-thread{padding-inline-start:0}.lens-stubs a{padding:.5rem .44rem .5rem 1.4rem}.lens-stubs::after{inset-inline-start:.8rem}}
+@media print{.lens-guide,.axis-controls{display:none}.scope-basis,.axis-caption,.rail-unknown{color:black}}
+
+.scene-compare{padding:.56rem .62rem .45rem;border-block-end:1px solid #8c9c88;background:#e4e9dc;color:#254034}
+.scene-compare p{font-size:.68rem;line-height:1.4;margin:0}
+.scene-compare dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.35rem;margin:.3rem 0 .22rem}
+.scene-compare dt{font-size:.72rem;font-weight:750;margin:0}
+.scene-compare dd{margin:0;white-space:nowrap;font-size:.7rem;line-height:1.2}
+.scene-compare dd strong{font:750 clamp(1.15rem,3.3vw,1.95rem)/1.1 var(--serif)}
+.scene-compare dd span{color:#5a352c;border-inline-start:1px solid #789082;margin-inline-start:.25rem;padding-inline-start:.25rem;font-weight:800}
+
+</style>
+</head>
+<body>
+<a href="#main" class="jump">本文へ移動</a>
+<header class="top"><span>朝日新聞社 デジタル編成本部 ご担当者様へ</span><span lang="en">QIAO YIREN</span></header>
+<main id="main" tabindex="-1">
+<section class="hero" aria-labelledby="title">
+ <div><small>個人情報・報告規模 / 2025年度</small><h1 id="title">何人分として<br>報告されたか</h1><p>同じ「1件」でも、報告に記載された人数の規模は違います。人数のしきい値を動かして、組織区分ごとの報告を件数と割合で比べます。</p><a class="hero-action" href="#scope-plot">人数のしきい値を選ぶ <span aria-hidden="true">↓</span></a></div>
+ <figure class="hero-aside lens-guide" aria-labelledby="lens-title">
+ <figcaption id="lens-title">読み方のガイド：同じ報告を、二つの物差しで</figcaption>
+ <div class="lens-stubs">
+  <a href="#report-table" data-lens-view="count"><small>01 / 件数</small><b>該当する報告だけを数える</b><span>件数で見る ↓</span></a>
+  <a href="#scope-plot" data-lens-view="share"><small>02 / 割合</small><b>該当する報告 ÷ 区分の全報告</b><span>割合で見る ↓</span></a>
+ </div>
+ <div class="scene-compare"><p>例：1,001人以上として報告された件数</p><dl><div><dt>事業者等</dt><dd><strong>863</strong>件 <span>5.0%</span></dd></div><div><dt>国の行政機関等</dt><dd><strong>31</strong>件 <span>12.5%</span></dd></div></dl><p>件数が多いことと、全報告に占める割合が高いことは別です。</p></div>
+ <p class="lens-thread">図で人数のしきい値を動かすと、次の見え方を確かめられます。</p>
+ </figure>
+</section>
+<section class="instro" aria-labelledby="scope-plot">
+ <span class="eyebrow">しきい値を変える</span><h2 id="scope-plot" tabindex="-1">報告の規模にしきい値を引く</h2>
+ <p class="instrument-explain">人数のしきい値と、横軸の単位は別々に切り替えられます。単位ごとに、軸の範囲は固定しています。</p>
+ <div class="instrument-pad" id="control" hidden><label for="threshold">何人以上として報告されたか</label><output id="current" for="threshold" aria-live="off">1,001人以上</output><input id="threshold" type="range" min="0" max="2" value="0" step="1" aria-valuetext="1,001人以上" aria-describedby="kbd"><div class="instrument-ticks" aria-hidden="true"><span>1,001人</span><span>10,001人</span><span>50,001人</span></div><p id="kbd">つまみを動かすか、左右の矢印キーで切り替えます。三つの位置は区分で、間隔は人数差を表しません。</p></div>
+ <p class="static-message" id="no-js-label">1,001人以上の比較。すべての人数区分は下の表に掲載。</p>
+ <div class="axis-controls" id="axis-controls" hidden role="group" aria-label="横軸の単位"><button type="button" data-view="count" aria-pressed="false">件数</button><button type="button" data-view="share" aria-pressed="true">割合</button></div>
+ <p id="scope-basis" class="scope-basis">割合の分母は各区分の全報告。事業者等の17,139件には、委任先省庁で処理した報告も含みます。人数不明は分母に入れ、しきい値以上の件数には含めません。</p>
+ <p class="axis-caption" id="axis-caption">横軸：割合（0〜15%）</p>
+ <div class="rail-scale" id="rail-scale" aria-hidden="true"><span>0%</span><span>5%</span><span>10%</span><span>15%</span></div>
+ <ul class="rails" aria-label="組織区分別の報告件数と割合" aria-describedby="scope-basis">
+  <li class="rail-row" data-group="private"><dl><dt>個人情報取扱事業者等</dt><dd><strong class="rail-rate">5.0%</strong><span class="rail-count">863件 / 17,139件</span><span class="rail-unknown">分母のうち人数不明 233件</span></dd></dl><div class="rail-track" style="--position:33.57%" aria-hidden="true"><i></i></div></li>
+  <li class="rail-row" data-group="central"><dl><dt>国の行政機関等</dt><dd><strong class="rail-rate">12.5%</strong><span class="rail-count">31件 / 248件</span><span class="rail-unknown">分母のうち人数不明 0件</span></dd></dl><div class="rail-track" style="--position:83.3333%" aria-hidden="true"><i></i></div></li>
+  <li class="rail-row" data-group="local"><dl><dt>地方公共団体等</dt><dd><strong class="rail-rate">6.8%</strong><span class="rail-count">138件 / 2,030件</span><span class="rail-unknown">分母のうち人数不明 19件</span></dd></dl><div class="rail-track" style="--position:45.32%" aria-hidden="true"><i></i></div></li>
+ </ul>
+ <p class="readout" id="readout">1,001人以上では、国の行政機関等の割合が最も高い一方、件数が最も多いのは事業者等です。</p>
+ <p class="instro-foot">いずれも報告の内訳であり、組織の漏えいリスクの比較ではありません。</p>
+</section>
+<section class="scope" aria-labelledby="how">
+ <span class="eyebrow">集計の読み方</span><h2 id="how">人数と件数を区別する</h2>
+ <p>人数は報告に記載された本人の数です。確定できない場合は、該当する可能性のある人を含む最大人数で報告されます。表はその人数帯ごとの報告数で、実人数や被害者の合計ではありません。</p>
+ <p>事業者等と行政機関等では法定報告の要件が異なります。報告には漏えいだけでなく、滅失・毀損とそのおそれも含まれます。図の分子は付表の人数帯を足した値で、別の表にある報告義務の該当事由「本人数1000人超」とは別集計です。</p>
+ <details class="static-cuts"><summary>三つのしきい値の結果を表で確認</summary><table><caption>該当する処理件数（各区分の全報告に占める割合）</caption><thead><tr><th scope="col">しきい値</th><th scope="col">事業者等</th><th scope="col">国の行政機関等</th><th scope="col">地方公共団体等</th></tr></thead><tbody><tr><th scope="row">1,001人</th><td>863<br>5.0%</td><td>31<br>12.5%</td><td>138<br>6.8%</td></tr><tr><th scope="row">10,001人</th><td>302<br>1.8%</td><td>10<br>4.0%</td><td>35<br>1.7%</td></tr><tr><th scope="row">50,001人</th><td>121<br>0.7%</td><td>5<br>2.0%</td><td>14<br>0.7%</td></tr></tbody></table></details>
+ <details id="report-table" open><summary>人数区分の表（件）</summary><table><caption>2025年度（2025年4月〜2026年3月） / 報告の処理件数</caption><thead><tr><th scope="col">人数帯</th><th scope="col">事業者等</th><th scope="col">国の行政<br>機関等</th><th scope="col">地方公共<br>団体等</th></tr></thead><tbody>
+ <tr><th scope="row">1,000人以下</th><td>16,043</td><td>217</td><td>1,873</td></tr><tr><th scope="row">1,001〜10,000</th><td>561</td><td>21</td><td>103</td></tr><tr><th scope="row">10,001〜50,000</th><td>181</td><td>5</td><td>21</td></tr><tr><th scope="row">50,001人以上</th><td>121</td><td>5</td><td>14</td></tr><tr class="unknown"><th scope="row">人数不明</th><td>233</td><td>0</td><td>19</td></tr><tr><th scope="row">計</th><td>17,139</td><td>248</td><td>2,030</td></tr></tbody></table></details>
+</section>
+</main>
+<footer class="meta"><p>出典：<a href="https://www.ppc.go.jp/aboutus/report/annual_report_2025/">個人情報保護委員会 令和7年度年次報告</a> 付表2（2）②。割合は掲載件数から計算し、小数第1位に丸めています。</p>
+<details><summary>制作の分担</summary><p>テーマと方向性：<span lang="en">QIAO YIREN</span>。公開統計の整理、可視化・実装にはAIを活用した。応募用の自主制作。</p></details></footer>
+
+<script>
+(() => {
+ 'use strict';
+ const field=document.querySelector('#threshold');
+ const label=document.querySelector('#current');
+ const plot=document.querySelector('.instro');
+ const modes=[...document.querySelectorAll('[data-view]')];
+ const ticks=[...document.querySelectorAll('#rail-scale span')];
+ const scales={count:{max:900,ticks:['0','300','600','900件'],caption:'横軸：件数（0〜900件）'},share:{max:15,ticks:['0%','5%','10%','15%'],caption:'横軸：割合（0〜15%）'}};
+ let view='share';
+ const setView=(next)=>{
+   if(!Object.hasOwn(scales,next)||view===next)return;
+   view=next;
+   plot.setAttribute('data-axis-jump','');
+   update();
+   requestAnimationFrame(()=>requestAnimationFrame(()=>plot.removeAttribute('data-axis-jump')));
+ };
+ const cuts=['1,001人以上','10,001人以上','50,001人以上'];
+ const data={private:[17139,561,181,121],central:[248,21,5,5],local:[2030,103,21,14]};
+ const readings=['1,001人以上では、国の行政機関等の割合が最も高い一方、件数が最も多いのは事業者等です。','10,001人以上では、事業者等302件と地方公共団体等35件の割合が、いずれも2%を下回ります。','50,001人以上では、事業者等と地方公共団体等は丸めると同じ0.7%。分子・分母はそれぞれ異なります。'];
+ const fmt=new Intl.NumberFormat('ja-JP');
+ const update=()=>{
+   const cut=Number(field.value);
+   if(!Object.hasOwn(cuts,cut))return;
+   const axis=scales[view];
+   modes.forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.view===view)));
+   ticks.forEach((tick,i)=>{tick.textContent=axis.ticks[i]});
+   document.querySelector('#axis-caption').textContent=axis.caption;
+   label.value=cuts[cut];
+   field.setAttribute('aria-valuetext',cuts[cut]);
+   document.querySelector('#readout').textContent=readings[cut];
+   document.querySelectorAll('[data-group]').forEach(row=>{
+     const [total,...bins]=data[row.dataset.group];
+     const count=bins.slice(cut).reduce((a,b)=>a+b,0);
+     const pct=100*count/total;
+     const rate=pct.toFixed(1)+'%';
+     row.querySelector('.rail-rate').textContent=view==='share'?rate:fmt.format(count)+'件';
+     row.querySelector('.rail-count').textContent=view==='share'?fmt.format(count)+'件 / '+fmt.format(total)+'件':rate+'（全'+fmt.format(total)+'件に対し）';
+     row.querySelector('.rail-track').style.setProperty('--position',String(100*(view==='share'?pct:count)/axis.max)+'%');
+   });
+ };
+ update();
+ document.querySelector('#control').hidden=false;
+ document.querySelector('#axis-controls').hidden=false;
+ modes.forEach(btn=>btn.addEventListener('click',()=>setView(btn.dataset.view)));
+ document.querySelectorAll('[data-lens-view]').forEach(link=>{link.setAttribute('href','#scope-plot');link.addEventListener('click',()=>setView(link.dataset.lensView));});
+ document.querySelector('#no-js-label').hidden=true;
+ field.addEventListener('input',update);
+})();
+
+</script>
+<nav aria-label="特集の一覧" style="padding:.85rem 1rem;text-align:center;background:#f3efe6;color:#161e27;border-top:1px solid #a89b8d"><a href="index.html">特集「個人情報を、読み解く。」へ戻る</a></nav>
+</body>
+</html>
