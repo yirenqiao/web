@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#171416">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-xXmPtYjtgIhkKgNn6V8lo7Mg15iBU45Vaf1qyZJUGnk='; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>個人情報の漏えい等　報告は減り、紙のみは増えた | QIAO YIREN</title>
+<meta name="description" content="個人情報保護委員会が直接処理した法定報告は6.0％減。そのうち紙媒体のみは14.6％増。個人情報の漏えい等を公表資料から読む。">
+<style>
+:root{--ink:#211a1c;--red:#921f2d;--bright:#ff8d7d;--paper:#f7f0e6;--paper2:#fffaf2;--mute:#594d4c;--line:#cdbcb1;--shade:#d7cbc6;--dark:#181417;--serif:"Hiragino Mincho ProN","Yu Mincho","Noto Serif CJK JP",Georgia,serif;--sans:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,"Noto Sans CJK JP",system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:auto;background:var(--paper);color:var(--ink)}
+body{margin:0;font-family:var(--sans);line-height:1.8}
+a{color:var(--red);text-decoration-thickness:1px;text-underline-offset:.23em}
+a:focus-visible,button:focus-visible,summary:focus-visible,h2:focus,h3:focus,[tabindex="-1"]:focus-visible{outline:2px solid #aa3a3e;outline-offset:5px}
+h1,h2,h3,p,figure{margin:0}
+button,summary{font:inherit;cursor:pointer}
+[hidden]{display:none!important}
+.sr,.skip:not(:focus){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip:focus{position:fixed;top:8px;left:8px;z-index:20;background:#ffdfc2;padding:.45rem .7rem;color:var(--dark)}
+.hero{background:var(--dark);color:var(--paper);min-height:100svh;display:grid;grid-template-rows:auto 1fr auto;justify-items:stretch;padding:clamp(1rem,4.4vh,2.8rem) clamp(1rem,6.7vw,6.8rem) .72rem;overflow:hidden}
+.mast,.hero-foot{display:flex;align-items:center;justify-content:space-between;gap:.65rem 2rem;flex-wrap:wrap;font-size:.78rem;letter-spacing:.055em;color:#e5d4c7}
+.mast{padding-bottom:.7rem;border-bottom:1px solid #80646a;position:relative;z-index:2}
+.mast .byline,.end span{letter-spacing:.24em;font-weight:800;font-feature-settings:"kern"}
+.hero-foot{border-top:1px solid #80646a;padding-top:.45rem;line-height:1.45}
+.lead{min-width:0;display:grid;grid-template-columns:minmax(0,1.03fr) minmax(0,1fr);align-items:center;gap:clamp(1.2rem,3vw,4rem);padding-block:clamp(1.15rem,5vh,4rem)}
+.lead-copy{min-width:0;z-index:1}
+.tag,.folio{font-size:.77rem;line-height:1.45;font-weight:750;letter-spacing:.07em}
+.tag{color:#eeb29e;margin-bottom:.9rem}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.18;letter-spacing:.02em;text-wrap:pretty}
+h1{font-size:clamp(2.22rem,min(4.15vw,8.8vh),4.65rem)}
+h1 strong{display:block;color:var(--bright);font-family:var(--sans);font-size:clamp(3.6rem,min(8.5vw,16vh),8.9rem);line-height:1.04;letter-spacing:-.055em;margin:.09em 0 .02em;white-space:nowrap;font-variant-numeric:lining-nums tabular-nums}
+h1 strong span{font-size:.51em;letter-spacing:-.035em;margin-left:.12em}
+.subhead{color:#f3e6db;font-size:clamp(.95rem,1.2vw + .18rem,1.23rem);max-width:36em;line-height:1.75;margin:.95rem 0 0}
+.lead-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.4rem 1.1rem;margin:1.3rem 0 0}
+.cta,.step-next,.jump-nav a{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:44px;font-weight:750;text-decoration:none;line-height:1.32}
+.cta{padding:.62rem .84rem;font-size:.89rem}
+.cta.light{color:#261c1e;background:#fce5d3;border:1px solid #fce5d3}
+.cta.light:hover{background:#f4c9b4}
+.simple{color:#fae9dc;font-size:.87rem;font-weight:700;display:inline-flex;align-items:center;min-height:44px}
+.cover-art{min-width:0;position:relative}
+.cover-live{position:relative;border:1px solid #765d62;width:100%;aspect-ratio:1.28;background:#342528;overflow:hidden}
+.cover-live :is(svg,picture,img){display:block;width:100%;height:100%;object-fit:cover}
+.cover-live picture img{object-position:75% 52%}
+.cover-live picture~.cover-vector{display:none}
+.cover-art figcaption{font-size:.71rem;letter-spacing:.12em;text-align:right;color:#decbc0;padding:.3rem 0 0}
+.cover-vector .art-back{animation:pull 1.55s cubic-bezier(.16,.7,.22,1) both;transform-origin:center}
+.cover-vector .art-mid{animation:pull 1.34s .05s cubic-bezier(.16,.7,.22,1) both;transform-origin:90% 60%}
+.cover-vector .art-near{animation:bring 1.46s .04s cubic-bezier(.16,.7,.22,1) both;transform-origin:82% 60%}
+.cover-vector .art-lines{stroke-dasharray:830;animation:trace 1.9s .15s ease-out both}
+@keyframes pull{from{transform:translate(-1.25rem,1rem) scale(.98)}to{transform:none}}
+@keyframes bring{from{transform:translate(1.5rem,-.65rem) scale(1.045)}to{transform:none}}
+@keyframes trace{from{stroke-dashoffset:810;opacity:.2}to{stroke-dashoffset:0;opacity:.8}}
+.wide{width:min(1150px,calc(100% - 2.5rem));margin-inline:auto}
+article h2{font-size:clamp(2rem,5.4vw,5.25rem)}
+article h3{font-size:clamp(1.42rem,3.2vw,3.22rem)}
+.folio{color:var(--red);margin-bottom:.65rem;text-transform:none}
+.content-block{background:var(--paper2);border-block:1px solid var(--line);padding-block:clamp(2.4rem,7vh,6rem)}
+.two-col,.trend-panels{display:grid;grid-template-columns:minmax(0,.84fr) minmax(0,1.2fr);gap:clamp(1.2rem,5vw,5.75rem)}
+.section-head p:not(.folio),.intro p:not(.folio){font-size:clamp(.93rem,1.05vw + .24rem,1.15rem);max-width:34em;margin:1rem 0 0;color:var(--mute)}
+.compare{padding-block:clamp(3.2rem,7vh,6rem);min-height:min(92svh,62rem)}
+.compare .section-head h2{font-size:clamp(2.2rem,min(5vw,9vh),5.45rem)}
+.chart-cap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.3rem 1rem;font-weight:800;font-size:1.03rem}
+.chart-cap small{color:var(--mute);font-weight:550;font-size:.78rem}
+.comparator{min-width:0;align-self:center;border-top:4px solid var(--ink);padding:1rem 0 0}
+.mode{display:flex;gap:.32rem;margin:.6rem 0 .8rem}
+.mode button{min-height:44px;padding:.45rem .85rem;background:var(--paper2);color:var(--ink);border:1px solid #887771;font-size:.87rem;font-weight:700}
+.mode button[aria-pressed=true]{background:var(--dark);border-color:var(--dark);color:var(--paper)}
+.chart-scale{display:grid;grid-template-columns:repeat(3,1fr);margin:.35rem 0 .75rem;color:#5f504e;border-bottom:1px solid #a08e85;padding-bottom:.35rem;font-size:.77rem;font-variant-numeric:tabular-nums}
+.chart-scale :nth-child(2){text-align:center}.chart-scale :last-child{text-align:right}
+.stack-row{margin:.85rem 0 1.15rem}
+.stack-head{display:flex;justify-content:space-between;gap:.3rem .5rem;flex-wrap:wrap;align-items:baseline;font-size:.91rem;font-weight:780}
+.stack-head span{font-size:.87rem;color:#6b4342;font-weight:700;font-variant-numeric:tabular-nums}
+.stack-bars{display:flex;background:#e4d9d1;height:clamp(18px,3.3vh,35px);margin-top:.3rem;position:relative}
+.stack-bars::after{content:"";position:absolute;inset:0;border-left:1px solid #6f5d59;pointer-events:none}
+.stack-bars b{height:100%;min-width:0;display:block;flex:0 0 var(--share);transition:flex-basis .26s ease-out}
+.c-paper{background:#a82c3a}.c-electronic{background:#534443}.c-mix{background:#875747}.c-other{background:#a39289}
+.chart-legend{list-style:none;padding:0;display:flex;gap:.15rem .75rem;flex-wrap:wrap;color:#473838;font-size:.78rem}
+.chart-legend li{display:flex;align-items:center;gap:.33rem}
+.chart-legend i{display:inline-block;width:10px;height:10px;border:1px solid #58434a}
+.chart-take{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;margin:.95rem 0 0;padding:.75rem 0;border-block:1px solid #ad968b}
+.chart-take span{display:block;font-size:.75rem;color:var(--mute)}
+.chart-take strong{display:block;color:var(--ink);font-size:clamp(1.17rem,3vw,2rem);line-height:1.2;font-variant-numeric:tabular-nums}
+.chart-take div:last-child strong{color:var(--red)}
+.compare[data-paper=true] .stack-bars b:not(.c-paper){opacity:.48}
+.story{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.92fr);column-gap:clamp(1.8rem,6vw,6.2rem);margin-block:clamp(2rem,6vh,4.5rem)}
+.rail{align-self:start;position:sticky;top:max(1.2rem,calc((100svh - 30rem)/2));z-index:2}
+.journey{background:#fff9ef;border:1px solid #bca498;border-top:4px solid var(--red);padding:clamp(.65rem,2vw,1.5rem);min-width:0}
+.journey figcaption{display:flex;align-items:baseline;justify-content:space-between;gap:.2rem 1rem;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:.4rem}
+.journey figcaption span{color:var(--mute);font-size:.78rem}.journey figcaption strong{font-size:clamp(.86rem,1.5vw,1.18rem)}
+.data-viz{display:block;width:100%;height:auto;max-height:57svh;margin:.45rem 0 0}
+.data-viz text{fill:var(--ink);font-family:var(--sans);}
+.data-viz .v-lab{font-size:19px;font-weight:700}
+.data-viz .v-n{font-size:25px;font-weight:790;font-variant-numeric:tabular-nums}
+.data-viz .v-hint{font-size:16px;fill:#5f514d}
+.data-viz .v-red{fill:var(--red)}
+.v-bed{fill:#e0d4cd}.v-all{fill:#594349}.v-direct{fill:#775862}.v-paper{fill:#a82c3a}
+.guide{stroke:#cfbcb1;stroke-width:.9;fill:none}.boundary{stroke:#6b4d51;stroke-width:1;fill:none}
+.viz-note{color:#513c3e;font-size:.8rem;line-height:1.4;min-height:2.7em;margin:.15rem 0 .4rem}
+.jump-nav{display:flex;gap:.4rem}
+.jump-nav a{flex:1;background:var(--paper2);color:var(--ink);border:1px solid #8f7974;font-size:.77rem;text-align:center;padding:.2rem .3rem}
+.jump-nav a[aria-current=step]{background:var(--dark);color:var(--paper);border-color:var(--dark)}
+.steps section{min-height:90svh;display:flex;flex-direction:column;justify-content:center;align-items:start;padding:1.4rem 0 2.5rem;scroll-margin-top:.4rem}
+.steps h3{font-size:clamp(1.9rem,4.35vw,4.4rem);max-width:100%}
+.steps p:not(.folio){margin:1rem 0 0;font-size:clamp(.94rem,1.05vw + .3rem,1.12rem);line-height:1.65}
+.steps .aside{border-left:2px solid var(--red);padding-left:.65rem;color:#62494a}
+.step-next{background:var(--red);color:#fff5ec;margin:1rem 0 0;padding:.5rem .65rem;font-size:.84rem}
+.step-next:hover{background:#70151e}
+.key-word{color:var(--red);font-weight:800}
+.story:not([data-enhanced=true]) .rail,.story[data-quiet=true] .rail{position:static}
+.story:not([data-enhanced=true]) .steps section,.story[data-quiet=true] .steps section{min-height:0;padding:1rem 0}
+.breakdown,.trend-figure{min-width:0}
+.breakdown figcaption,.trend-figure figcaption{font-weight:800;display:flex;justify-content:space-between;gap:.3rem .8rem;flex-wrap:wrap;padding-bottom:.55rem;border-bottom:1px solid #b6a49d}
+.breakdown figcaption span,.trend-figure figcaption span{font-size:.8rem;color:var(--mute);font-weight:600}
+.stack{margin:.75rem 0;display:flex;width:100%;height:20px}
+.stack i{display:block;flex:0 0 calc(var(--share)*1%);background:#a82c3a}.stack i:nth-child(2){background:#534443}.stack i:nth-child(3){background:#875747}.stack i:nth-child(4){background:#a39289}
+.numeric,.bar-table{border-collapse:collapse;width:100%;font-size:.92rem;font-variant-numeric:tabular-nums;text-align:left}
+.numeric th,.numeric td{padding:.36rem .3rem;border-bottom:1px solid #d4c3bb}
+.numeric td,.numeric thead :not(:first-child){text-align:right}
+.numeric .featured{color:var(--red);font-weight:800}.numeric .tot{font-weight:800}
+.source-line{font-size:.74rem;color:var(--mute);line-height:1.5;margin:.68rem 0 0}
+.horizon,.bottom,.close-reading{padding-block:clamp(2.2rem,7vh,6rem)}
+.trend-panels{grid-template-columns:repeat(2,minmax(0,1fr));margin:1.5rem 0 0}
+.axis{margin:.5rem 5.2rem .2rem 2.9rem;padding:.1rem .2rem;border-bottom:1px solid #ae9790;display:flex;justify-content:space-between;font-size:.77rem;color:var(--mute)}
+.bar-table th{width:3rem;padding:.27rem .25rem .27rem 0}
+.bar-table td{display:grid;grid-template-columns:minmax(0,1fr) 4.8rem;align-items:center;gap:.3rem}
+.bar-table td>span:last-child{text-align:right}
+.track{display:block;height:.78rem;background:#e3d8d2}.track b{display:block;background:#755e61;width:var(--pct);height:100%}
+.recent{color:var(--red);font-weight:800}.recent .track b{background:#a82c3a}
+.trend-note{font-size:.86rem;margin:.6rem 0 0;color:var(--mute)}
+.bottom{background:#ebdfd7;border-top:1px solid var(--line)}
+.sources h3{font-family:var(--sans);font-size:1.15rem}.sources ul{list-style:none;padding:0;margin:.65rem 0}
+.sources li{padding:.65rem 0;border-bottom:1px solid #c8b7af}
+.sources li span{display:block;font-size:.79rem;line-height:1.55;color:var(--mute)}
+.sources li a,.data-link{font-weight:730}
+.sources details{padding:.4rem 0;margin:.65rem 0;border-bottom:1px solid #c8b7af;font-size:.9rem}
+.sources summary{min-height:44px;line-height:44px;font-weight:740;color:#4c2d33}
+.sources details p{font-size:.83rem;color:#504042;margin:0 0 .7rem;line-height:1.75}
+.end{padding:1.4rem 0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.3rem 1rem;font-size:.82rem}
+.cause-chart .bar-table th{width:6rem}.cause-chart .axis{margin-left:6rem}
+.close-reading{background:var(--dark);color:var(--paper)}
+.close-reading .folio{color:var(--bright)}
+.close-reading .section-head p:not(.folio){color:#eadbd3}
+.steps-list{list-style:none;margin:0;padding:0;counter-reset:guide}
+.steps-list li{border-top:1px solid #8e6c73;padding:.7rem .1rem .8rem 3rem;position:relative;counter-increment:guide}
+.steps-list li::before{content:"0" counter(guide);position:absolute;left:.08rem;top:.76rem;color:var(--bright);font-weight:800}
+.steps-list strong{display:block;font-size:1.03rem}
+.steps-list p{font-size:.85rem;color:#f2e0d8}
+@media(max-width:760px){
+ .hero{min-height:0;padding:1rem 1rem .55rem}
+ .mast,.hero-foot{font-size:.69rem;gap:.12rem .6rem}
+ .mast{padding-bottom:.45rem}
+ .lead{display:block;padding-block:.92rem .55rem}
+ .tag{font-size:.66rem;margin-bottom:.38rem}
+ h1{font-size:clamp(1.62rem,7.9vw,3.35rem)}
+ h1 strong{font-size:clamp(3.46rem,17vw,6.5rem)}
+ .subhead{font-size:.87rem;line-height:1.55;margin:.52rem 0 0}
+ .lead-actions{margin:.58rem 0 0;gap:.22rem .75rem}
+ .cta{font-size:.78rem}.simple{font-size:.78rem}
+ .cover-art{margin-top:.55rem}
+ .cover-live{aspect-ratio:2.65;max-height:28svh}
+ .cover-live picture img{object-position:72% 54%}
+ .cover-vector .art-near{transform-origin:80% 65%}
+ .cover-art figcaption{font-size:.62rem;padding:.08rem 0 0}
+ .wide{width:calc(100% - 1.8rem)}
+ .two-col,.trend-panels{grid-template-columns:minmax(0,1fr);gap:1.32rem}
+ .compare{min-height:0;padding-block:2.15rem}
+ .compare .section-head h2{font-size:clamp(2rem,8vw,3.3rem)}
+ article h2{font-size:clamp(1.9rem,8vw,3rem)}
+ .section-head p:not(.folio){margin:.55rem 0 0}
+ .story{display:block;margin-block:1.35rem}
+ .story[data-enhanced=true]:not([data-quiet=true]) .rail{top:.1rem;height:0}
+ .journey{padding:.47rem .52rem .37rem}
+ .journey figcaption{gap:.19rem .45rem;padding-bottom:.24rem}
+ .journey figcaption span{font-size:.67rem}
+ .journey figcaption strong{font-size:.75rem}
+ .data-viz{height:clamp(145px,30svh,222px);max-height:none;margin:.17rem 0 0}
+ .viz-note{font-size:.68rem;margin:.12rem 0 .26rem;min-height:0}
+ .jump-nav{gap:.28rem}.jump-nav a{min-height:38px;font-size:.69rem}
+ .story[data-enhanced=true]:not([data-quiet=true]) .steps section{min-height:90svh;padding:calc(clamp(145px,30svh,222px) + 6.8rem) .15rem 1.7rem;justify-content:flex-start}
+ .steps h3{font-size:clamp(1.52rem,5.7vw,2.5rem)}
+ .steps p:not(.folio){font-size:.89rem;margin:.52rem 0 0}
+ .step-next{margin:.54rem 0 0}
+ .source-line{font-size:.69rem}
+ .chart-legend{gap:.1rem .53rem;font-size:.72rem}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media(forced-colors:active){
+ .v-all,.v-direct,.v-paper,.c-paper,.c-electronic,.c-mix,.c-other,.stack i,.track b{background:CanvasText;fill:CanvasText;stroke:Canvas}
+ .v-bed{fill:Canvas;stroke:CanvasText}.data-viz text{fill:CanvasText}
+ .chart-legend i{border:1px solid CanvasText}
+}
+@media print{.hero{min-height:0;display:block}.cover-art,.mode,.jump-nav{display:none!important}.story{display:block}.rail{position:static!important;height:auto!important}.steps section{min-height:0!important;padding:1rem 0!important}.close-reading{background:white;color:#211a1c}.close-reading .section-head p:not(.folio),.steps-list p{color:#211a1c}}
+
+.compare-exact{font-size:.81rem;margin:.5rem 0;color:#533c3d}.compare-exact summary{min-height:42px;line-height:42px;font-weight:700}
+
+/* Same two visual planes become the two measured paper-only bars.
+   The ordinary accessible chart directly below is independent of the cover. */
+.cover-scroll-track{display:none}
+.cover-reveal[data-cover-motion=true] .cover-scroll-track{display:block;height:clamp(14rem,57svh,34rem);background:var(--dark)}
+.cover-reveal[data-cover-motion=true] .hero{position:sticky;top:0;z-index:1}
+.cover-reveal[data-cover-motion=true] .cover-vector :is(.art-back,.art-mid,.art-near,.art-lines){animation:none}
+.cover-vector .art-chart{opacity:0}
+.cover-vector .art-chart text{fill:#f8e8d9;font-family:var(--sans);font-variant-numeric:tabular-nums}
+.cover-vector .art-chart .major{font-weight:800;fill:#ffc0af}
+.cover-vector .art-chart .scale-line{stroke:#a58080;stroke-width:1;fill:none}
+@media(max-width:760px){
+ .cover-reveal[data-cover-motion=true] .cover-scroll-track{height:clamp(12rem,46svh,24rem)}
+}
+@media(max-height:500px) and (max-width:760px){
+ .cover-reveal[data-cover-motion=true] .hero{position:relative}
+ .cover-reveal[data-cover-motion=true] .cover-scroll-track{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+<main id="main" tabindex="-1">
+<div class="cover-reveal">
+<section class="hero" aria-labelledby="main-title">
+  <div class="mast"><p>朝日新聞社 デジタル編成本部 ご担当者様へ</p><p class="byline" lang="en">QIAO YIREN</p></div>
+  <div class="lead">
+    <div class="lead-copy">
+      <p class="tag">個人情報の漏えい等<span aria-hidden="true"> / </span>2024→2025年度</p>
+      <h1 id="main-title">報告は減少。<br>「紙のみ」は増加。<strong>14.6<span>％増</span></strong></h1>
+      <p class="subhead">個人情報保護委員会が直接処理した法定報告は6.0％減。一方、紙媒体のみは8,959件から10,263件に増えた。</p>
+      <div class="lead-actions"><a class="cta light" href="#comparison">数字の違いを読む <span aria-hidden="true">↓</span></a><a class="simple" href="#sources">出典・集計方法</a></div>
+    </div>
+    <figure class="cover-art">
+      <div class="cover-live"><svg class="cover-vector" preserveAspectRatio="xMidYMid slice" viewBox="0 0 620 540" focusable="false" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="page" x1="0" x2=".92" y1="0" y2="1"><stop stop-color="#f6ede0"/><stop offset=".58" stop-color="#ddcfbe"/><stop offset="1" stop-color="#baa391"/></linearGradient>
+          <linearGradient id="back" x2="1" y2=".65"><stop stop-color="#302426"/><stop offset="1" stop-color="#513236"/></linearGradient>
+          <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0v28" fill="none" stroke="#d9a89a" stroke-opacity=".23" stroke-width=".65"/></pattern>
+          <pattern id="rules" width="32" height="16" patternUnits="userSpaceOnUse"><path d="M0 15.5h32" fill="none" stroke="#3e2926" stroke-opacity=".22" stroke-width=".75"/></pattern>
+        </defs>
+        <path fill="url(#back)" d="M0 0h620v540H0z"/><path fill="url(#grid)" d="M0 0h620v540H0z"/>
+        <path class="art-back art-context" d="m52 364 384-179 149 126-381 182z" fill="#20181a" opacity=".55"/>
+        <g class="art-mid">
+          <path class="art-context" d="m91 313 325-150 136 116-324 153z" fill="#94402f"/>
+          <path class="art-context" d="m86 300 327-151 134 116-324 156z" fill="#2a2325"/>
+          <polygon points="96 284 424 135 554 248 234 401" fill="#b74e3b" data-morph-plane="0" data-start="96 284 424 135 554 248 234 401" data-end="82 205 350.77 205 350.77 236 82 236"/>
+          <path class="art-context" d="m148 283 267-123 109 88-270 128z" fill="none" stroke="#eacdbf" stroke-opacity=".45"/>
+        </g>
+        <g class="art-near">
+          <path class="art-context" d="m74 255 337-155 139 119-332 162z" fill="#915e4e" opacity=".65" transform="translate(14 20)"/>
+          <polygon points="76 240 411 83 550 203 218 367" fill="url(#page)" data-morph-plane="1" data-start="76 240 411 83 550 203 218 367" data-end="82 322 389.89 322 389.89 353 82 353"/>
+          <path class="art-context" d="m116 234 288-133 117 101-284 140z" fill="url(#rules)"/>
+          <path class="art-context" d="m167 244 217-102 13 11-216 104zm35 30 175-83 12 10-175 83zm34 27 195-93 12 10-193 95z" fill="#2a2424" opacity=".82"/>
+          <path class="art-context" d="m426 204 24-11 21 19-25 12z" fill="#974634"/>
+        </g>
+        <g class="art-lines art-context" fill="none" stroke="#f5ecde" stroke-width="1" opacity=".8"><path d="M44 106h110L254 53h218m-16 0 20-10 20 10-20 10z"/><path d="M49 446h92l92 51h260m-11-9h24v18h-24z"/><path d="m557 130 30-14v122l-20 9m-10-129h30m-30 119h30"/></g>
+<g class="art-chart"><text x="82" y="195" font-size="27" font-weight="750">2024年度</text><text class="major" x="532" y="195" text-anchor="end" font-size="31">8,959件</text><path d="M82 239H532" class="scale-line"/><text x="82" y="312" font-size="27" font-weight="750">2025年度</text><text class="major" x="532" y="312" text-anchor="end" font-size="31">10,263件</text><path d="M82 356H532" class="scale-line"/><path d="M82 370H532m-450 0v9m225-9v9m225-9v9" class="scale-line"/><text x="82" y="394" font-size="25">0</text><text x="307" y="394" text-anchor="middle" font-size="25">7,500</text><text x="532" y="394" text-anchor="end" font-size="25">15,000件</text></g>
+      </svg></div>
+      <figcaption data-cover-caption>イメージ図</figcaption>
+    </figure>
+  </div>
+  <div class="hero-foot"><span>個人情報保護委員会・各年度年次報告</span><span>報告件数を読む</span></div>
+</section>
+<div class="cover-scroll-track" aria-hidden="true"></div>
+</div>
+
+<article aria-label="法定報告の集計を読む">
+
+<section class="compare wide two-col" id="comparison" tabindex="-1" aria-labelledby="comparison-title">
+  <header class="section-head">
+    <p class="folio">同じ基準で比べる</p>
+    <h2 id="comparison-title">総数と紙、<br>逆の動き。</h2>
+    <p>事業者等からの法定報告のうち、個人情報保護委員会が直接処理した2年度分。紙のみの割合は、63.1％から76.9％になった。</p>
+    <a class="step-next" href="#denominator">集計の範囲を確かめる <span aria-hidden="true">↓</span></a>
+  </header>
+  <figure class="comparator" aria-labelledby="cmp-caption">
+    <figcaption class="chart-cap" id="cmp-caption">報告の媒体別内訳 <small>直接処理分</small></figcaption>
+    <div class="mode" role="group" aria-label="グラフの表示単位" hidden><button type="button" data-mode="count" aria-pressed="true">件数</button><button type="button" data-mode="share" aria-pressed="false">構成比</button></div>
+    <p class="sr" role="status" data-mode-status></p>
+    <div class="chart-scale" aria-hidden="true"><span>0</span><span>7,500</span><span>15,000件</span></div>
+    <div class="stack-row" data-stack-total="14198"><div class="stack-head"><strong>2024年度　計14,198件</strong><span>紙のみ 8,959件（63.1％）</span></div><div class="stack-bars" aria-hidden="true"><b class="c-paper" style="--share:59.726667%" data-count="8959"></b><b class="c-electronic" style="--share:29.173333%" data-count="4376"></b><b class="c-mix" style="--share:0.300000%" data-count="45"></b><b class="c-other" style="--share:5.453333%" data-count="818"></b></div></div><div class="stack-row" data-stack-total="13345"><div class="stack-head"><strong>2025年度　計13,345件</strong><span>紙のみ 10,263件（76.9％）</span></div><div class="stack-bars" aria-hidden="true"><b class="c-paper" style="--share:68.420000%" data-count="10263"></b><b class="c-electronic" style="--share:13.300000%" data-count="1995"></b><b class="c-mix" style="--share:0.466667%" data-count="70"></b><b class="c-other" style="--share:6.780000%" data-count="1017"></b></div></div>
+    <ul class="chart-legend" aria-label="凡例"><li><i class="c-paper" aria-hidden="true"></i>紙のみ</li><li><i class="c-electronic" aria-hidden="true"></i>電子のみ</li><li><i class="c-mix" aria-hidden="true"></i>電子と紙</li><li><i class="c-other" aria-hidden="true"></i>その他</li></ul>
+    <div class="chart-take"><div><span>直接処理の全体</span><strong>6.0％減</strong></div><div><span>紙媒体のみ</span><strong>14.6％増</strong></div></div>
+    <details class="compare-exact"><summary>2年度の内訳の件数</summary>
+      <table class="numeric" aria-label="媒体別の件数"><thead><tr><th scope="col">媒体</th><th scope="col">2024年度</th><th scope="col">2025年度</th></tr></thead><tbody>
+      <tr class="featured"><th scope="row">紙のみ</th><td>8,959</td><td>10,263</td></tr><tr><th scope="row">電子のみ</th><td>4,376</td><td>1,995</td></tr><tr><th scope="row">電子と紙</th><td>45</td><td>70</td></tr><tr><th scope="row">その他</th><td>818</td><td>1,017</td></tr><tr class="tot"><th scope="row">直接処理の計</th><td>14,198</td><td>13,345</td></tr>
+      </tbody></table>
+    </details>
+    <p class="source-line">出典：令和6年度年次報告・付表1（2）④、令和7年度年次報告・付表2（2）④</p>
+  </figure>
+</section>
+
+<section class="story wide" id="denominator" tabindex="-1" aria-label="全体から紙媒体の割合をたどる">
+  <aside class="rail" aria-label="2025年度の法定報告から紙媒体のみをたどる図">
+    <figure class="journey">
+      <figcaption><span>2025年度の集計範囲</span><strong data-visual-title>法定報告 17,139件</strong></figcaption>
+      <svg class="data-viz" viewBox="0 0 440 290" role="img" aria-labelledby="funnel-title funnel-desc" xmlns="http://www.w3.org/2000/svg">
+        <title id="funnel-title">法定報告17,139件、直接処理13,345件、そのうち紙媒体のみ10,263件</title>
+        <desc id="funnel-desc">すべての棒は17,139件を同じ幅の基準にする。紙のみの割合76.9％の分母は、直接処理の13,345件。</desc>
+        <path class="guide" d="M12 62v209m104-209v209m104-209v209m104-209v209m104-209v209"/>
+        <text class="v-lab" x="12" y="42">法定報告の全体</text><text class="v-n" x="428" y="42" text-anchor="end">17,139</text>
+        <rect class="v-bed" x="12" y="56" width="416" height="22" rx="2"/><rect data-v-all class="v-all" x="12" y="56" width="416" height="22" rx="2"/>
+        <g data-v-stage="1"><text class="v-lab" x="12" y="131">委員会が直接処理</text><text class="v-n" x="428" y="131" text-anchor="end">13,345</text>
+        <rect class="v-bed" x="12" y="145" width="416" height="22" rx="2"/><rect data-v-direct class="v-direct" x="12" y="145" width="323.912" height="22" rx="2"/>
+        <path d="M335.912 140v32" class="boundary"/><text class="v-hint" x="428" y="190" text-anchor="end">省庁経由 3,794</text></g>
+        <g data-v-stage="2"><text class="v-lab" x="12" y="229">そのうち、紙媒体のみ</text><text class="v-n v-red" x="428" y="229" text-anchor="end">10,263</text>
+        <rect class="v-bed" x="12" y="242" width="323.912" height="22" rx="2"/><rect data-v-paper class="v-paper" x="12" y="242" width="249.105" height="22" rx="2"/></g>
+      </svg>
+      <p class="viz-note" data-visual-note>棒の長さは17,139件を基準にそろえた。</p>
+      <nav aria-label="図の場面" class="jump-nav">
+        <a href="#total" data-jump="0">報告全体</a>
+        <a href="#direct" data-jump="1">直接処理</a>
+        <a href="#paper" data-jump="2">紙のみ</a>
+      </nav>
+    </figure>
+  </aside>
+  <div class="steps">
+    <section id="total" aria-labelledby="total-title" data-step="0">
+      <p class="folio">何を数えたか</p><h3 id="total-title" tabindex="-1">17,139件は、<br>報告の処理件数。</h3>
+      <p>個人情報取扱事業者等による法律上の報告。漏えいのほか、滅失、毀損（きそん）や、そのおそれがある場合も含む。</p>
+      <p class="aside">発生した事故の総数でも、影響を受けた人数でもない。</p>
+      <a class="step-next" href="#direct">報告の経路を見る <span aria-hidden="true">↓</span></a>
+    </section>
+    <section id="direct" aria-labelledby="direct-title" data-step="1">
+      <p class="folio">集計の境界</p><h3 id="direct-title" tabindex="-1">媒体別表の分母は、<br>直接処理の13,345件。</h3>
+      <p>委任先省庁を通じた3,794件も17,139件には含まれる。ただし、ここで使う年次報告の媒体別表には入っていない。</p>
+      <a class="step-next" href="#paper">紙のみの割合を見る <span aria-hidden="true">↓</span></a>
+    </section>
+    <section id="paper" aria-labelledby="paper-title" data-step="2">
+      <p class="folio">紙が占める割合</p><h3 id="paper-title" tabindex="-1">10,263件を、<br>13,345件で割る。</h3>
+      <p>紙媒体のみが<span class="key-word">76.9％</span>。電子媒体のみ・両方・その他は別に集計されている。省庁経由の報告も合わせた全国の紙の割合は、この表からは分からない。</p>
+      <a class="step-next" href="#causes">原因の内訳を見る <span aria-hidden="true">↓</span></a>
+    </section>
+  </div>
+</section>
+
+
+<section class="content-block" id="causes" tabindex="-1" aria-labelledby="causes-title">
+  <div class="wide two-col">
+    <header class="section-head"><p class="folio">媒体とは別の集計</p><h2 id="causes-title">渡し間違い、<br>送り間違い。</h2>
+      <p>2025年度の直接処理分を、今度は原因から見る。報告に記された原因の集計で、先ほどの「紙のみ」の内訳ではない。</p>
+    </header>
+    <figure class="trend-figure cause-chart" aria-labelledby="cause-chart-title">
+      <figcaption id="cause-chart-title"><strong>報告された原因の一部</strong><span>直接処理13,345件｜0〜7,000件</span></figcaption>
+      <div class="axis" aria-hidden="true"><span>0</span><span>3,500</span><span>7,000件</span></div>
+      <table class="bar-table" aria-labelledby="cause-chart-title"><thead class="sr"><tr><th scope="col">原因</th><th scope="col">件数</th></tr></thead><tbody><tr><th scope="row">誤交付</th><td><span class="track" aria-hidden="true"><b style="--pct:92.042857%"></b></span><span>6,443</span></td></tr><tr><th scope="row">誤送付</th><td><span class="track" aria-hidden="true"><b style="--pct:49.528571%"></b></span><span>3,467</span></td></tr><tr><th scope="row">不正アクセス</th><td><span class="track" aria-hidden="true"><b style="--pct:17.942857%"></b></span><span>1,256</span></td></tr></tbody></table>
+      <p class="trend-note">公表表の「報告者」「委託先」「不明」を、原因ごとに合算した。この資料から、紙の報告に占める各原因の割合は分からない。</p>
+      <p class="source-line">出典：令和7年度年次報告・付表2（2）⑤</p>
+    </figure>
+  </div>
+</section>
+
+<section class="close-reading" id="notice" tabindex="-1" aria-labelledby="notice-title">
+  <div class="wide two-col">
+    <header class="section-head"><p class="folio">読者ができること</p><h2 id="notice-title">通知が来たら、<br>まず事実を確かめる。</h2><p>何が対象かが分かれば、取るべき対応も絞れる。</p></header>
+    <ol class="steps-list">
+      <li><strong>通知のリンクではなく、公式情報へ。</strong><p>サービスの公式サイトや公式アプリを自分で開き、案内を確認する。</p></li>
+      <li><strong>自分が対象か。どの情報が対象か。</strong><p>漏えいが確認されたのか、おそれの段階なのかも確かめる。</p></li>
+      <li><strong>漏えいした情報に合わせて対応する。</strong><p>パスワードが対象なら、使い回したサービスも別々のものに変更。カード情報なら、発行会社に相談し、明細を確認する。</p></li>
+    </ol>
+  </div>
+</section>
+<section class="bottom" id="sources" tabindex="-1" aria-labelledby="sources-title">
+  <div class="wide two-col">
+    <div class="section-head"><p class="folio">出典と集計方法</p><h2 id="sources-title">割合には、<br>分母がある。</h2><p>件数、人数、媒体。違うものを一つの数字として読まない。</p></div>
+    <div class="sources">
+      <h3>一次資料</h3>
+      <ul>
+        <li><a href="https://www.ppc.go.jp/aboutus/report/annual_report_2025/">個人情報保護委員会　令和7年度年次報告</a><span>付表2（1）①、（2）④・⑤。法定報告の全体、直接処理、媒体・原因の内訳。</span></li>
+        <li><a href="https://www.ppc.go.jp/aboutus/report/annual_report_2024/">令和6年度年次報告</a><span>付表1（1）①・（2）④。法定報告の全体と媒体の内訳。</span></li>
+        <li><a href="https://www.ipa.go.jp/security/anshin/attention/2026/mgdayori20261026.html">IPA　個人情報等が漏えいした際の対処と日頃の対策</a><span>通知を受けた後の確認と対応。</span></li>
+      </ul>
+      <details>
+        <summary>範囲と計算式を見る</summary>
+        <p>個人情報保護法第26条第1項に基づく個人情報取扱事業者等の法定報告の処理件数。行政機関等の別集計と任意報告は除く。同じ事象に複数の報告が出る場合がある。2024年度には、委託先で起きた一つの事案に関わる報告2,745件が含まれた。</p>
+        <p>紙媒体のみの割合：10,263 ÷ 13,345（2025年度）。前年比は2024年度を分母とした件数の差。直接処理：（13,345 − 14,198）÷ 14,198。紙のみ：（10,263 − 8,959）÷ 8,959。前年比と割合は小数第1位で表示。全体・直接・紙の図の幅は、17,139件に対する各件数に比例する。</p>
+      </details>
+      <a class="data-link" href="data:text/csv;base64,77u/5bm05bqmLOWMuuWIhizpoIXnm64s5Yem55CG5Lu25pWwLOWHuuWFuFVSTCzlj4LnhafnrofmiYAKMjAyNCznm7TmjqXlh6bnkIbjg7vlqpLkvZMs57SZ44Gu44G/LDg5NTksaHR0cHM6Ly93d3cucHBjLmdvLmpwL2Fib3V0dXMvcmVwb3J0L2FubnVhbF9yZXBvcnRfMjAyNC8s5LuY6KGoMe+8iDLvvInikaMKMjAyNCznm7TmjqXlh6bnkIbjg7vlqpLkvZMs6Zu75a2Q44Gu44G/LDQzNzYsaHR0cHM6Ly93d3cucHBjLmdvLmpwL2Fib3V0dXMvcmVwb3J0L2FubnVhbF9yZXBvcnRfMjAyNC8s5LuY6KGoMe+8iDLvvInikaMKMjAyNCznm7TmjqXlh6bnkIbjg7vlqpLkvZMs6Zu75a2Q44Go57SZLDQ1LGh0dHBzOi8vd3d3LnBwYy5nby5qcC9hYm91dHVzL3JlcG9ydC9hbm51YWxfcmVwb3J0XzIwMjQvLOS7mOihqDHvvIgy77yJ4pGjCjIwMjQs55u05o6l5Yem55CG44O75aqS5L2TLOOBneOBruS7liw4MTgsaHR0cHM6Ly93d3cucHBjLmdvLmpwL2Fib3V0dXMvcmVwb3J0L2FubnVhbF9yZXBvcnRfMjAyNC8s5LuY6KGoMe+8iDLvvInikaMKMjAyNCzms5XlrprloLHlkYos55u05o6l5Yem55CGLDE0MTk4LGh0dHBzOi8vd3d3LnBwYy5nby5qcC9hYm91dHVzL3JlcG9ydC9hbm51YWxfcmVwb3J0XzIwMjQvLOS7mOihqDHvvIgx77yJ4pGgCjIwMjQs5rOV5a6a5aCx5ZGKLOWnlOS7u+WFiOecgeW6gee1jOeUsSw0ODU4LGh0dHBzOi8vd3d3LnBwYy5nby5qcC9hYm91dHVzL3JlcG9ydC9hbm51YWxfcmVwb3J0XzIwMjQvLOS7mOihqDHvvIgx77yJ4pGgCjIwMjQs5rOV5a6a5aCx5ZGKLOWFqOS9kywxOTA1NixodHRwczovL3d3dy5wcGMuZ28uanAvYWJvdXR1cy9yZXBvcnQvYW5udWFsX3JlcG9ydF8yMDI0Lyzku5jooagx77yIMe+8ieKRoAoyMDI1LOebtOaOpeWHpueQhuODu+WqkuS9kyzntJnjga7jgb8sMTAyNjMsaHR0cHM6Ly93d3cucHBjLmdvLmpwL2Fib3V0dXMvcmVwb3J0L2FubnVhbF9yZXBvcnRfMjAyNS8s5LuY6KGoMu+8iDLvvInikaMKMjAyNSznm7TmjqXlh6bnkIbjg7vlqpLkvZMs6Zu75a2Q44Gu44G/LDE5OTUsaHR0cHM6Ly93d3cucHBjLmdvLmpwL2Fib3V0dXMvcmVwb3J0L2FubnVhbF9yZXBvcnRfMjAyNS8s5LuY6KGoMu+8iDLvvInikaMKMjAyNSznm7TmjqXlh6bnkIbjg7vlqpLkvZMs6Zu75a2Q44Go57SZLDcwLGh0dHBzOi8vd3d3LnBwYy5nby5qcC9hYm91dHVzL3JlcG9ydC9hbm51YWxfcmVwb3J0XzIwMjUvLOS7mOihqDLvvIgy77yJ4pGjCjIwMjUs55u05o6l5Yem55CG44O75aqS5L2TLOOBneOBruS7liwxMDE3LGh0dHBzOi8vd3d3LnBwYy5nby5qcC9hYm91dHVzL3JlcG9ydC9hbm51YWxfcmVwb3J0XzIwMjUvLOS7mOihqDLvvIgy77yJ4pGjCjIwMjUs5rOV5a6a5aCx5ZGKLOebtOaOpeWHpueQhiwxMzM0NSxodHRwczovL3d3dy5wcGMuZ28uanAvYWJvdXR1cy9yZXBvcnQvYW5udWFsX3JlcG9ydF8yMDI1Lyzku5jooagy77yIMe+8ieKRoAoyMDI1LOazleWumuWgseWRiizlp5Tku7vlhYjnnIHluoHntYznlLEsMzc5NCxodHRwczovL3d3dy5wcGMuZ28uanAvYWJvdXR1cy9yZXBvcnQvYW5udWFsX3JlcG9ydF8yMDI1Lyzku5jooagy77yIMe+8ieKRoAoyMDI1LOazleWumuWgseWRiizlhajkvZMsMTcxMzksaHR0cHM6Ly93d3cucHBjLmdvLmpwL2Fib3V0dXMvcmVwb3J0L2FubnVhbF9yZXBvcnRfMjAyNS8s5LuY6KGoMu+8iDHvvInikaAKMjAyNSznm7TmjqXlh6bnkIbjg7vljp/lm6As6Kqk5Lqk5LuY77yP5aCx5ZGK6ICFLDYwNzIsaHR0cHM6Ly93d3cucHBjLmdvLmpwL2Fib3V0dXMvcmVwb3J0L2FubnVhbF9yZXBvcnRfMjAyNS8s5LuY6KGoMu+8iDLvvInikaQKMjAyNSznm7TmjqXlh6bnkIbjg7vljp/lm6As6Kqk5Lqk5LuY77yP5aeU6KiX5YWILDE5MixodHRwczovL3d3dy5wcGMuZ28uanAvYWJvdXR1cy9yZXBvcnQvYW5udWFsX3JlcG9ydF8yMDI1Lyzku5jooagy77yIMu+8ieKRpAoyMDI1LOebtOaOpeWHpueQhuODu+WOn+WboCzoqqTkuqTku5jvvI/kuI3mmI4sMTc5LGh0dHBzOi8vd3d3LnBwYy5nby5qcC9hYm91dHVzL3JlcG9ydC9hbm51YWxfcmVwb3J0XzIwMjUvLOS7mOihqDLvvIgy77yJ4pGkCjIwMjUs55u05o6l5Yem55CG44O75Y6f5ZugLOiqpOmAgeS7mO+8j+WgseWRiuiAhSwyODg5LGh0dHBzOi8vd3d3LnBwYy5nby5qcC9hYm91dHVzL3JlcG9ydC9hbm51YWxfcmVwb3J0XzIwMjUvLOS7mOihqDLvvIgy77yJ4pGkCjIwMjUs55u05o6l5Yem55CG44O75Y6f5ZugLOiqpOmAgeS7mO+8j+WnlOiol+WFiCw1MDYsaHR0cHM6Ly93d3cucHBjLmdvLmpwL2Fib3V0dXMvcmVwb3J0L2FubnVhbF9yZXBvcnRfMjAyNS8s5LuY6KGoMu+8iDLvvInikaQKMjAyNSznm7TmjqXlh6bnkIbjg7vljp/lm6As6Kqk6YCB5LuY77yP5LiN5piOLDcyLGh0dHBzOi8vd3d3LnBwYy5nby5qcC9hYm91dHVzL3JlcG9ydC9hbm51YWxfcmVwb3J0XzIwMjUvLOS7mOihqDLvvIgy77yJ4pGkCjIwMjUs55u05o6l5Yem55CG44O75Y6f5ZugLOS4jeato+OCouOCr+OCu+OCue+8j+WgseWRiuiAhSw1MzMsaHR0cHM6Ly93d3cucHBjLmdvLmpwL2Fib3V0dXMvcmVwb3J0L2FubnVhbF9yZXBvcnRfMjAyNS8s5LuY6KGoMu+8iDLvvInikaQKMjAyNSznm7TmjqXlh6bnkIbjg7vljp/lm6As5LiN5q2j44Ki44Kv44K744K577yP5aeU6KiX5YWILDMyOCxodHRwczovL3d3dy5wcGMuZ28uanAvYWJvdXR1cy9yZXBvcnQvYW5udWFsX3JlcG9ydF8yMDI1Lyzku5jooagy77yIMu+8ieKRpAoyMDI1LOebtOaOpeWHpueQhuODu+WOn+WboCzkuI3mraPjgqLjgq/jgrvjgrnvvI/kuI3mmI4sMzk1LGh0dHBzOi8vd3d3LnBwYy5nby5qcC9hYm91dHVzL3JlcG9ydC9hbm51YWxfcmVwb3J0XzIwMjUvLOS7mOihqDLvvIgy77yJ4pGkCg==" download="privacy-ppc-data.csv">記事に使った集計値を保存（CSV）</a>
+      <details class="production">
+        <summary>制作の分担</summary><p>テーマと方向性：<span lang="en">QIAO YIREN</span>。公開統計の整理、可視化と実装にはAIを活用した。</p>
+      </details>
+    </div>
+  </div>
+</section>
+</article>
+</main>
+<footer class="end wide"><span lang="en">QIAO YIREN</span><a href="#main">ページの先頭へ ↑</a></footer>
+<script>
+(() => {
+  'use strict';
+  const media = matchMedia('(prefers-reduced-motion: reduce)');
+  const story = document.querySelector('.story');
+  const comparison = document.querySelector('.compare');
+  const steps = [...story.querySelectorAll('[data-step]')];
+  const groups = [...story.querySelectorAll('[data-v-stage]')];
+  const links = [...story.querySelectorAll('[data-jump]')];
+  const title = story.querySelector('[data-visual-title]');
+  const note = story.querySelector('[data-visual-note]');
+  const chooser = comparison.querySelector('.mode');
+  const axis = [...comparison.querySelectorAll('.chart-scale span')];
+  const buttons = [...chooser.querySelectorAll('button')];
+  const modeStatus = comparison.querySelector('[data-mode-status]');
+  const rows = [...comparison.querySelectorAll('[data-stack-total]')];
+  const words = [
+    ['法定報告 17,139件','棒の長さは17,139件を基準にそろえた。'],
+    ['直接処理 13,345件','直接処理に、省庁経由の3,794件を足すと全体になる。'],
+    ['紙媒体のみ 10,263件','76.9％の分母は、直接処理した13,345件。']
+  ];
+  let frame=0, phase=-1, last=-10;
+  const clamp = (x)=>Math.min(1,Math.max(0,x));
+  chooser.hidden = false;
+  function setMode(mode) {
+    const share = mode === 'share';
+    for (const row of rows) for (const seg of row.querySelectorAll('[data-count]')) {
+      const width=Number(seg.dataset.count)/(share?Number(row.dataset.stackTotal):15000)*100;
+      seg.style.setProperty('--share',width.toFixed(6)+'%');
+    }
+    ['0',share?'50％':'7,500',share?'100％':'15,000件'].forEach((v,i)=>axis[i].textContent=v);
+    buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.mode===mode)));
+    const modeWord=share?'構成比':'件数';
+    modeStatus.textContent=modeWord+'で表示。'+(share?'各年度の直接処理件数を100％とする。':'両年度とも0〜15,000件。');
+    comparison.dataset.mode=mode;
+  }
+  buttons.forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.mode)));
+  function render() {
+    frame=0; const h=innerHeight;
+    const quiet=media.matches;
+    story.dataset.quiet=String(quiet);
+    const position=steps[0].getBoundingClientRect().top;
+    const span=Math.max(1,steps[1].getBoundingClientRect().top-position);
+    const scroll=Math.max(0,Math.min(2,(-position+.11*h)/span));
+    const selected=quiet?2:Math.min(2,Math.floor(scroll+.15));
+    if (selected!==phase) {
+      phase=selected;
+      [title.textContent,note.textContent]=words[selected];
+      links.forEach((a,i)=>i===selected?a.setAttribute('aria-current','step'):a.removeAttribute('aria-current'));
+      story.dataset.phase=String(selected);
+    }
+    if(Math.abs(scroll-last)>.001 || quiet){
+      last=scroll;
+      groups.forEach((g,i)=>{
+        const progress=quiet?1:clamp((scroll-i-.35)*1.52);
+        g.style.opacity=String(progress);
+      });
+    }
+    comparison.dataset.paper=String(comparison.getBoundingClientRect().top < -h*.09 && comparison.getBoundingClientRect().bottom > h*.35);
+  }
+  function queue(){if(!frame)frame=requestAnimationFrame(render);}
+  story.dataset.enhanced='true';
+  addEventListener('scroll',queue,{passive:true});
+  addEventListener('resize',queue,{passive:true});
+  addEventListener('pageshow',queue);
+  media.addEventListener('change',queue);
+  for(const link of document.querySelectorAll('a[href^="#"]')){
+    link.addEventListener('click',()=>{
+      const el=document.getElementById(link.hash.slice(1)); if(!el)return;
+      const focus=el.querySelector('[tabindex="-1"]')||el;
+      if(!focus.hasAttribute('tabindex')) focus.setAttribute('tabindex','-1');
+      requestAnimationFrame(()=>focus.focus({preventScroll:true}));
+    });
+  }
+  setMode('count');render();
+})();
+
+;
+(() => {
+  'use strict';
+  const wrap=document.querySelector('.cover-reveal');
+  if(!wrap)return;
+  const sv=wrap.querySelector('svg.cover-vector');
+  const track=wrap.querySelector('.cover-scroll-track');
+  const graph=sv?.querySelector('.art-chart');
+  const close=wrap.querySelector('[data-cover-caption]');
+  const marks=[...wrap.querySelectorAll('[data-morph-plane]')];
+  if(!sv||!track||!graph||marks.length!==2)return;
+  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+  const phone=matchMedia('(max-width:760px)');
+  const pnum=(s)=>s.trim().split(/\s+/).map(Number);
+  const defs=marks.map(mark=>({mark,a:pnum(mark.dataset.start),b:pnum(mark.dataset.end)}));
+  const steps=[...sv.querySelectorAll('.art-context')];
+  const clamp=x=>Math.max(0,Math.min(1,x)); const ease=x=>x*x*(3-2*x);
+  let frame=0, previous=-1, lastSmall;
+  function render(){
+    frame=0;
+    const quiet=reduced.matches;
+    wrap.dataset.coverMotion=String(!quiet);
+    if(quiet){
+      for(const s of steps)s.style.opacity='';
+      graph.style.opacity='0';sv.setAttribute('viewBox','0 0 620 540');
+      for(const k of defs){k.mark.setAttribute('points',k.a.join(' '));k.mark.style.removeProperty('fill');}
+      close.textContent='イメージ図';
+      wrap.dataset.coverState='static';previous=-1;return;
+    }
+    const t=clamp(-wrap.getBoundingClientRect().top/Math.max(1,track.offsetHeight));
+    const small=phone.matches;if(Math.abs(t-previous)<.0009&&lastSmall===small)return;
+    previous=t;lastSmall=small;
+    const p=ease(clamp((t-.04)/.86));
+    const art=1-ease(clamp(t/.53));
+    const data=ease(clamp((t-.57)/.31));
+    const fy=['#b74e3b','#ebdccc'], ends=['#e37b71','#ff9280'];
+    function rgb(hex,i){return parseInt(hex.slice(1+i*2,3+i*2),16);}
+    for(let i=0;i<defs.length;i++){
+      const {mark,a,b}=defs[i];
+      mark.setAttribute('points',a.map((v,k)=>(v+(b[k]-v)*p).toFixed(2)).join(' '));
+      const fill=Array.from({length:3},(_,c)=>Math.round(rgb(fy[i],c)+(rgb(ends[i],c)-rgb(fy[i],c))*p));
+      mark.style.fill='rgb('+fill.join(',')+')';
+    }
+    for(const item of steps)item.style.opacity=art.toFixed(3);
+    graph.style.opacity=data.toFixed(3);
+    if(small)sv.setAttribute('viewBox','0 '+(168*p).toFixed(2)+' 620 '+(540-304*p).toFixed(2));
+    else sv.setAttribute('viewBox','0 0 620 540');
+    const state=t>=.91?'data':t>.15?'transition':'art';
+    wrap.dataset.coverState=state;
+    close.textContent=state==='data'?'紙媒体のみの件数｜委員会直接処理分':'イメージ図から、実際の報告件数へ';
+  }
+  function queue(){if(frame===0) frame=requestAnimationFrame(render);}
+  addEventListener('scroll',queue,{passive:true});
+  addEventListener('resize',queue,{passive:true});
+  addEventListener('pageshow',queue);
+  reduced.addEventListener('change',queue);phone.addEventListener('change',queue);render();
+})();
+</script>
+</body>
+</html>
